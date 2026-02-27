@@ -1,0 +1,9 @@
+{
+  "name": "Clean Madurai",
+  "description": "A production-ready civic reporting platform for Madurai citizens to report garbage, drainage, and sewage issues directly to PWD admins, featuring AI-powered severity classification and real-time tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
